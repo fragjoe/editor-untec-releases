@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-editor.untec.id-2563FF?style=for-the-badge)](https://editor.untec.id)
 [![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-2021%2B-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)](https://editor.untec.id)
-[![macOS](https://img.shields.io/badge/macOS-Universal%207.2%20MB-1c1c1c?style=for-the-badge&logo=apple&logoColor=white)](https://editor.untec.id)
+[![macOS](https://img.shields.io/badge/macOS-Universal%207.3%20MB-1c1c1c?style=for-the-badge&logo=apple&logoColor=white)](https://editor.untec.id)
 [![Windows](https://img.shields.io/badge/Windows-Setup%203.5%20MB-1c1c1c?style=for-the-badge&logo=windows&logoColor=white)](https://editor.untec.id)
 
 **[Visit Official Website & Download → editor.untec.id](https://editor.untec.id)**
@@ -37,7 +37,7 @@
 ## Why Editors Choose editor.untec.id
 
 - **Fast Native Engine** — Analyze & cut 1-hour podcasts locally in seconds, with no upload wait time.
-- **Ultra-Light Modern Installers (< 10 MB)** — **7.2 MB** Universal `.dmg` (Apple Silicon M1–M4 + Intel) and **3.5 MB** Modern Dark `.exe` (Windows 10 & 11). Zero extra setup: no Python or FFmpeg installation required.
+- **Ultra-Light Modern Installers (< 10 MB)** — **7.3 MB** Universal `.dmg` (Apple Silicon M1–M4 + Intel) and **3.5 MB** Modern Dark `.exe` (Windows 10 & 11). Zero extra setup: no Python or FFmpeg installation required.
 - **100% Local & Private** — Your raw podcast audio and footage never leave your machine. No AI/LLM training on your client files.
 - **Offline-Ready** — Sign in once with Google inside Premiere Pro and continue working completely offline.
 - **Flexible Plans** — Start with the **Free** monthly quota (no credit card required), or upgrade to **Pro** (unlimited, 1 device) or **Support 1 Year** (unlimited + all future features, up to **2 devices**).
